@@ -19,23 +19,22 @@ public class TicTacToeGUI {
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setSize(500, 600);
         frame.setLayout(new BorderLayout(10,10));
-        frame.getContentPane().setBackground(new Color(245,245,245)); // light background
+        frame.getContentPane().setBackground(new Color(245,245,245)); 
 
-        // Header
+        
         JLabel header = new JLabel("Tic-Tac-Toe vs AI");
         header.setFont(new Font("Arial", Font.BOLD, 28));
         header.setHorizontalAlignment(SwingConstants.CENTER);
         header.setForeground(new Color(50,50,50));
         frame.add(header, BorderLayout.NORTH);
 
-        // Status label
+        
         statusLabel = new JLabel("Your turn (X)");
         statusLabel.setFont(new Font("Arial", Font.PLAIN, 20));
         statusLabel.setHorizontalAlignment(SwingConstants.CENTER);
         statusLabel.setForeground(new Color(80,80,80));
         frame.add(statusLabel, BorderLayout.SOUTH);
 
-        // Board panel
         JPanel boardPanel = new JPanel();
         boardPanel.setLayout(new GridLayout(3, 3, 10, 10));
         boardPanel.setBackground(new Color(245,245,245));
@@ -53,10 +52,9 @@ public class TicTacToeGUI {
 
         frame.add(boardPanel, BorderLayout.CENTER);
 
-        // Reset button
         JButton resetBtn = new JButton("Reset Game");
         resetBtn.setFont(new Font("Arial", Font.BOLD, 18));
-        resetBtn.setBackground(new Color(100,149,237)); // cornflower blue
+        resetBtn.setBackground(new Color(100,149,237)); 
         resetBtn.setForeground(Color.WHITE);
         resetBtn.setFocusPainted(false);
         resetBtn.addActionListener(e -> resetBoard());
